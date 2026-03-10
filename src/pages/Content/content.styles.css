@@ -1,0 +1,19 @@
+.address-icon {
+    display: inline-block;
+    line-height: 0.6;
+    font-size: 14px;
+    text-align: center;
+    color: #007B8B;
+    transform: translateY(-3px);
+}
+
+.address-icon-top,
+.address-icon-bottom {
+    margin: 0;
+    padding: 0;
+}
+
+.address-icon-middle {
+    margin: -2px 0;
+    padding: 0;
+}
